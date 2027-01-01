@@ -1,7 +1,7 @@
 {
   "name": "nyaack",
   "version": "0.4.12-preview.1",
-  "description": "Reads what anyone can read about a domain from outside, and says what it could not read.",
+  "description": "Compiler for the public surface of a domain. The core of nyaack.app.",
   "private": true,
   "license": "Apache-2.0",
   "type": "module",
