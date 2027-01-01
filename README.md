@@ -71,8 +71,10 @@ Exit codes: `0` read, `1` above the `--fail-on` level, `2` nothing could be read
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/checks-dark.png">
-  <img alt="The Page section of a report: one row for each check, with what it recorded." src="assets/checks-light.png">
+  <img alt="The full list of 71 checks, as on nyaack.app. The same names are in the table below." src="assets/checks-light.png">
 </picture>
+
+<sub>The list on nyaack.app. There, "account" marks the checks that need an account. In the core they run without one.</sub>
 
 | Group | Checks | |
 | --- | --- | --- |
