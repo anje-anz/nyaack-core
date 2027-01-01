@@ -1,0 +1,34 @@
+{
+  "name": "nyaack",
+  "version": "0.4.12-preview.1",
+  "description": "Reads what anyone can read about a domain from outside, and says what it could not read.",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://nyaack.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anje-anz/nyaack-core.git"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "nyaack": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --exclude tests/deep-pages.test.ts",
+    "test:browser": "vitest run tests/deep-pages.test.ts"
+  },
+  "dependencies": {
+    "@relaycorp/dnssec": "^1.12.1",
+    "playwright": "~1.60.0",
+    "tsx": "^4.20.6",
+    "undici": "^7.30.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "typescript": "^5",
+    "vitest": "^3.2.4"
+  }
+}
