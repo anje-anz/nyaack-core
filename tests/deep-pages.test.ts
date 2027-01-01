@@ -75,7 +75,8 @@ async function read(path: string, stayMs: number | undefined = 400) {
   return { artifacts, verdict: judgeDeepReading(artifacts) }
 }
 
-describe.skipIf(!existsSync(chromium.executablePath()))("pages built to be caught, or left alone", { timeout: 60_000 }, () => {
+// Without a browser these are skipped on a laptop, but must fail in CI: a full skip looks like a pass.
+describe.skipIf(!process.env.CI && !existsSync(chromium.executablePath()))("pages built to be caught, or left alone", { timeout: 60_000 }, () => {
   beforeAll(async () => {
     server = createServer((request, response) => {
       const path = request.url ?? "/"
